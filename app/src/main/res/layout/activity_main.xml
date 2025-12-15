@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enter Phone Number"
+        android:textSize="18sp" />
+
+    <EditText
+        android:id="@+id/etPhone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="e.g. 0123456789"
+        android:inputType="phone"
+        android:layout_marginTop="12dp" />
+
+    <Button
+        android:id="@+id/btnDial"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Open Dialer"
+        android:layout_marginTop="20dp" />
+
+    <Button
+        android:id="@+id/btnPolice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Call PDRM (999)"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#0000FF" />
+
+    <Button
+        android:id="@+id/btnAmbulance"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Call Ambulance (991)"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="#00AA00" />
+
+    <Button
+        android:id="@+id/btnFire"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Call Bomba (994)"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="#FF0000" />
+
+</LinearLayout>
